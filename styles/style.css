@@ -116,9 +116,8 @@ main {
 }
 
 .card-icon {
-    width: 150px;
-    height: auto;
-    max-height: 120px;
+    width: 140px;
+    height: 140px;
     object-fit: contain;
     margin: 0 auto 1rem;
     display: block;
