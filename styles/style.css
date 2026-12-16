@@ -116,14 +116,12 @@ main {
 }
 
 .card-icon {
-    width: 100%;
+    width: 150px;
     height: auto;
-    max-height: 250px;
+    max-height: 120px;
     object-fit: contain;
-    border-radius: 8px 8px 0 0;
-    margin: -2rem -2rem 1.5rem -2rem;
-    padding: 1rem;
-    background: #f9f9f9;
+    margin: 0 auto 1rem;
+    display: block;
 }
 
 .info-section {
